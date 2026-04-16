@@ -1,1 +1,1 @@
-# Loan-Default-Data-Analysis
+This project analyzes the Loan Default Prediction dataset sourced from Kaggle, originally derived from Coursera’s Loan Default Prediction Challenge. The data includes borrower demographics, financial indicators, and a binary default outcome indicating whether a loan was repaid or not. The primary goal is to explore patterns and relationships in the data that distinguish defaulters from non-defaulters, providing insights into credit risk drivers and informing potential predictive models for loan default prediction
